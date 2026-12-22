@@ -1,0 +1,37 @@
+:root{--y:#F6C51B;--k:#111;--g:#252525;--w:#fff}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font:17px/1.6 Barlow,Arial,sans-serif;background:var(--w);color:var(--k)}
+h1,h2,h3,.logo{font-family:"Barlow Condensed",Impact,sans-serif;line-height:1.05}
+h1{font-size:clamp(3rem,11vw,7rem);max-width:9em}h2{font-size:clamp(2rem,6vw,3.2rem);margin-bottom:20px}
+a{color:inherit}img,video{max-width:100%;display:block}
+header{position:sticky;top:0;z-index:5;background:var(--k);color:var(--w);display:flex;justify-content:space-between;align-items:center;padding:12px 5%}
+.logo{display:flex;gap:8px;align-items:center;font-size:1.4rem;text-decoration:none}
+#menu{font-size:1.6rem;background:none;border:0;color:var(--y)}
+nav{position:absolute;top:100%;left:0;right:0;background:var(--k);display:grid;gap:14px;padding:20px 5%;visibility:hidden;opacity:0;transform:translateY(-10px);transition:.25s}
+nav.open{visibility:visible;opacity:1;transform:none}nav a{text-decoration:none}
+.btn{display:inline-block;background:var(--y);color:var(--k);padding:12px 22px;border:2px solid var(--y);font:600 1rem Barlow,Arial,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s;margin-top:12px}
+nav .btn{margin:0;text-align:center}.btn:hover{transform:translateY(-3px)}.line{background:transparent;color:var(--w)}.black{background:var(--k);color:var(--w);border-color:var(--k)}
+section{padding:64px 5%}
+.hero{min-height:85vh;display:flex;align-items:flex-end;color:var(--w);background:linear-gradient(0deg,#111 5%,#1118),url(assets/images/hero-crane.webp) center/cover;animation:drift 20s ease-in-out infinite alternate}
+.hero>div{animation:in .9s both}.hero p{font-size:1.25rem;max-width:30em;margin:12px 0}
+.stripe{height:18px;background:repeating-linear-gradient(-45deg,var(--y) 0 22px,var(--k) 22px 44px)}
+.dark{background:var(--g);color:var(--w)}.yellow{background:var(--y)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.media{grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))}
+.card{background:var(--k);padding:24px;border-bottom:4px solid var(--y);display:flex;flex-direction:column;gap:8px;transition:transform .25s}
+.card:hover{transform:translateY(-6px)}.card span{font-size:2rem}.card h3{font-size:1.6rem}.card p{flex:1;color:#ccc}.card a{color:var(--y);font-weight:600}
+.why{list-style:none;padding:0}.why li{border-left:8px solid var(--y);padding:12px 16px;font-weight:600}
+.shot{border:0;padding:0;overflow:hidden;cursor:zoom-in}.shot img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .4s}.shot:hover img{transform:scale(1.07)}
+video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#000}
+iframe{width:100%;height:340px;border:0;margin-top:16px}
+form{display:grid;gap:14px;max-width:800px}label{display:grid;gap:4px}
+input,select,textarea{width:100%;padding:12px;font:inherit;border:0;border-radius:2px}
+:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+footer{background:var(--k);color:var(--w);padding:40px 5% 100px}
+.wa{position:fixed;right:18px;bottom:18px;z-index:9;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 4px 14px #0006;transition:transform .2s}.wa:hover{transform:scale(1.12)}
+dialog{margin:auto;border:0;padding:0;background:var(--k);max-width:92vw}dialog img{max-height:85vh}dialog::backdrop{background:#000d}dialog button{display:block;margin-left:auto;background:var(--y);border:0;padding:8px 14px}
+.js .reveal{opacity:0;transform:translateY(24px);transition:.6s}.js .reveal.seen{opacity:1;transform:none}
+@media(min-width:768px){form{grid-template-columns:1fr 1fr}.wide{grid-column:1/-1}}
+@media(min-width:1000px){#menu{display:none}nav{position:static;display:flex;align-items:center;visibility:visible;opacity:1;transform:none;padding:0}}
+@keyframes in{from{opacity:0;transform:translateY(30px)}}@keyframes drift{to{background-position:60% 40%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .reveal{opacity:1;transform:none}}
